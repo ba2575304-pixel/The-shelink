@@ -1,0 +1,404 @@
+/* =========================================
+   إعدادات الألوان والخطوط (عدّل هنا لتغيير ثيم الموقع بالكامل)
+   ========================================= */
+:root {
+    --bg-main: #0f172a;          /* لون الخلفية الأساسي (كحلي داكن) */
+    --bg-secondary: #1e293b;     /* لون البطاقات والأقسام الفرعية */
+    --primary-color: #f59e0b;    /* اللون المميز (برتقالي ذهبي) */
+    --primary-hover: #d97706;    /* لون الزر عند تمرير الماوس */
+    --text-main: #f8fafc;        /* لون النصوص الأساسية */
+    --text-muted: #94a3b8;       /* لون النصوص الفرعية */
+    --font-family: 'Tajawal', sans-serif;
+}
+
+/* إعدادات عامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    width: 60px;
+    height: 4px;
+    background-color: var(--primary-color);
+    display: block;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+/* الأزرار */
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-weight: 700;
+    transition: 0.3s ease;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-primary
+ {
+ 
+    background-color: transparent;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+}
+    
+
+   
+
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+    color: #000;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+}
+
+.btn-secondary:hover {
+    background-color: var(--primary-color);
+    color: #000;
+}
+
+/* القائمة العلوية */
+.navbar {
+    background-color: rgba(15, 23, 42, 0.95);
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 800;
+}
+
+.logo span {
+    color: var(--primary-color);
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.nav-links a {
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary-color);
+}
+.btn-nav{
+    border: #d97706 solid 2px;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+
+
+
+/* القسم الرئيسي */
+.hero {
+    padding: 100px 0;
+    text-align: center;
+}
+
+.badge {
+    background-color: rgba(245, 158, 11, 0.15);
+    color: var(--primary-color);
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-size: 3.2rem;
+    margin: 20px 0;
+    line-height: 1.3;
+}
+
+.hero h1 span {
+    color: var(--primary-color);
+}
+
+.hero p {
+    color: var(--text-muted);
+    max-width: 650px;
+    margin: 0 auto 35px;
+    font-size: 1.1rem;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+/* قسم من أنا */
+.about {
+    padding: 80px 0;
+    background-color: var(--bg-secondary);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.about-text h1 {
+    font-size: 3rem;
+    margin-bottom: 50px;
+    text-align: center;
+    color: #f59e0b;
+}
+
+.about-text p {
+    color: var(--text-muted);
+    margin-bottom: 25px;
+    margin-top: 25PX;
+    font-size: medium;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills span {
+    background-color: var(--bg-main);
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* قسم الخدمات */
+.services {
+    padding: 80px 0;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.service-card {
+    background-color: var(--bg-secondary);
+    padding: 35px 25px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+    border: 1px solid transparent;
+}
+
+.service-card:hover {
+    transform: translateY(30px);
+    border-color: var(--primary-color);
+}
+
+.service-card .icon {
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.service-card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* قسم معرض الأعمال */
+.portfolio {
+    padding: 80px 0;
+    background-color: var(--bg-secondary);
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.portfolio-item {
+    position:relative;
+    border-radius: 12px;
+    overflow: hidden;
+    height: 280px;
+    cursor: pointer;
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: 100%;
+    object-fit:cover;
+    transition: 0.5s ease;
+}
+
+.portfolio-overlay {
+    position:absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(15, 23, 42, 0.95), transparent);
+    display:flex;
+    flex-direction:column;
+    justify-content: flex-end;
+    padding: 25px;
+    opacity: 0;
+    transition: 0.2s ease;
+}
+
+.portfolio-item:hover img {
+    transform: scale(1.2);
+}
+
+.portfolio-item:hover .portfolio-overlay {
+    opacity:1;
+}
+
+.portfolio-overlay h3 {
+    color: var(--primary-color);
+    font-size: 1.2rem;
+}
+
+.portfolio-overlay p {
+    font-size: 0.9rem;
+    color: var(--text-main);
+}
+
+/* قسم التواصل */
+.contact {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.contact-desc {
+    color: var(--text-muted);
+    margin-bottom: 10px;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.1);
+    background-color: var(--bg-secondary);
+    color: var(--text-main);
+}
+.social-links{
+   
+    color: #ebe8e5;
+  
+    gap: 30px;
+    display: flex;
+    text-align: center;
+    margin-bottom: 50px;
+    padding-right: 580px;
+    padding-left: 590px;
+    font-size: 16px;
+    align-items: center;
+    font-family: 20px;
+       
+}
+#fes:hover{
+    color: #d97706;
+}
+#beh:hover{
+color:#d97706 
+}
+#ins:hover{
+    color: #d97706;
+}
+#fff{
+    text-align: center;
+}
+.container.num{
+    margin-top: 10px;
+    border-radius: 100px;
+
+}
+#nnn{
+    color: #f3ebeb;
+    
+    border-radius: 20px;
+    border: #f3ebeb solid 3px;
+    width: fit-content;
+    padding: 15px;
+    margin-top: 50px;
+    text-align: center;
+    align-items: center;
+    margin-right: 480px;
+
+}
+#nnn:hover{
+    background-color: #0b397a;
+}
